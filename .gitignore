@@ -1,0 +1,7 @@
+.idea/
+.claude/
+
+# 대용량 바이너리 파일
+react-3d-viewer/public/*.step
+react-3d-viewer/public/*.fbx
+react-3d-viewer/public/*.wasm
